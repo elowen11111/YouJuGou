@@ -1,0 +1,298 @@
+.main {
+    width: 980px;
+    height: 455px;
+    /* background-color: pink; */
+    margin-left: 220px;
+}
+
+.focus {
+    width: 1140px;
+    height: 455px;
+    background-image: url(../images/focus.gif);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: 1140px 455px;
+    position: relative;
+    border-radius: 50px;
+}
+
+.focusLeft {
+    height: 48px;
+    width: 48px;
+    background-image: url(../images/left.png);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: 48px 48px;
+    position: absolute;
+    top: 50%;
+    margin-top: -24px;
+    left: 0px;
+}
+
+.focusRight {
+    height: 48px;
+    width: 48px;
+    background-image: url(../images/right.png);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: 48px 48px;
+    position: absolute;
+    top: 50%;
+    margin-top: -24px;
+    right: 0px;
+}
+
+.focusDot {
+    height: 10px;
+    position: absolute;
+    left: 27px;
+    bottom: 38px;
+    background-color: transparent;
+}
+
+.focusDot ul li {
+    height: 8px;
+    width: 8px;
+    /* border-color: 1px solid var(--tbpc-bg1-alpha-color, rgba(0, 0, 0, 0.04));
+    background-color: var(--tbpc-bg1-color, #f5f5f5); */
+    /* float: left; */
+    background-color: #f9b3bb;
+    margin: 0 4px;
+    display: inline-block;
+    border-radius: 50%;
+}
+
+.main .focus .focusDot ul li:hover {
+    background-color: #fff;
+    height: 8px;
+    width: 16px;
+    border-radius: 4px;
+}
+
+.focusIntroduce1 {
+    position: absolute;
+    left: 76px;
+    top: 77px;
+    font-size: 38px;
+    line-height: 40px;
+    color: #fff;
+    font-weight: 600;
+    font-family: "JDZhengHT-Regular", Tahoma, Arial, "Hiragino Sans GB", "Microsoft YaHei", "\5B8B\4F53", sans-serif;
+}
+
+.focusIntroduce2 {
+    position: absolute;
+    left: 76px;
+    top: 130px;
+    font-size: 38px;
+    line-height: 40px;
+    color: #fff;
+    font-weight: 600;
+    font-family: "JDZhengHT-Regular", Tahoma, Arial, "Hiragino Sans GB", "Microsoft YaHei", "\5B8B\4F53", sans-serif;
+}
+
+.focusIntroduce3 {
+    position: absolute;
+    left: 84px;
+    top: 189px;
+    font-size: 24px;
+    line-height: 34px;
+    color: #fff;
+    /* font-weight: 600; */
+    font-family: "JDZhengHT-Regular", Tahoma, Arial, "Hiragino Sans GB", "Microsoft YaHei", "\5B8B\4F53", sans-serif;
+}
+
+/* 推荐模块 */
+.recom {
+    height: 163px;
+    margin-top: 18px;
+
+}
+
+.recom_hd {
+    float: left;
+    height: 163px;
+    width: 205px;
+    background-color: #5c5251;
+    text-align: center;
+    line-height: 163px;
+    font-size: 26px;
+    text-align: center;
+    border-radius: 30px 30px 30px 30px;
+    color: #fff;
+    /* font-family: "iconfont"; */
+}
+
+.recom_hd::before {
+    content: "";
+    font-family: "icomoon";
+    font-size: 26px;
+    color: #fff;
+}
+
+.recom_hd {
+    float: left;
+}
+
+.recom_bd ul .recom1 {
+    margin-left: 5px;
+    float: left;
+    background-image: url(../images/rem1.png);
+    background-repeat: no-repeat;
+    background-position: center center;
+    /* background-size: 330px 163px; */
+    height: 163px;
+    width: 542px;
+}
+
+.imgRecom {
+    height: 145px;
+    width: 145px;
+}
+
+.imgPosition {
+    float: right;
+    margin-top: 9px;
+    margin-right: 30px;
+}
+
+/* .recom_bd ul .recom2 {
+    float: left;
+    background-image: url(../images/rem4.png);
+    background-repeat: no-repeat;
+    background-position: center right;
+    background-size: 150px 150px;
+    height: 163px;
+    width: 440px;
+}
+
+.recomColor {
+    height: 163px;
+    width: 290px;
+    float: left;
+    background-color: #f7f7f7;
+} */
+
+/*.recom_bd ul .recom3 {
+    float: left;
+    background-image: url(../images/rem3.png);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: 330px 163px;
+    height: 163px;
+    width: 330px;
+} */
+
+/* .recom_bd ul li {
+    position: relative;
+}
+
+.recom_bd ul li::after {
+    content: '';
+    position: absolute;
+    right: 0;
+    top: 10px;
+    width: 1px;
+    height: 145px;
+    background-color: #fff;
+} */
+
+.recom2 {
+    background-color: #f2f0fd;
+    height: 163px;
+    width: 447px;
+    float: left;
+    border-radius: 10px 10px 10px 10px;
+}
+
+.recom2Content {
+    font-size: 34px;
+    line-height: 40px;
+    margin-top: 34px;
+    margin-left: 34px;
+    float: left;
+    color: #8c78ffff;
+    font-weight: 600;
+    font-family: "JDZhengHT-Regular", Tahoma, Arial, "Hiragino Sans GB", "Microsoft YaHei", "\5B8B\4F53", sans-serif;
+}
+
+.floor {
+    margin-top: 20px;
+    /* clear: both; */
+    margin-bottom: 20px;
+}
+
+/* .floorContent {
+    clear: both;
+} */
+
+.productImg {
+    height: 208px;
+    width: 208px;
+    border-radius: 10px 10px 10px 10px;
+}
+
+.produceIntroduce {
+    overflow: hidden;
+    width: 208px;
+    height: 48px;
+    margin-top: 4px;
+    color: #000;
+    font: 13px / 1.5 system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol, Noto Color Emoji, BlinkMacSystemFont, Helvetica Neue, Arial, PingFang SC, PingFang TC, PingFang HK, Microsoft Yahei, Microsoft JhengHei;
+    line-height: 18px;
+}
+
+.producePrice {
+    font-size: 18px;
+    line-height: 28px;
+    color: #ff0f23;
+    font-weight: 600;
+    font-family: "JDZhengHT-Regular", Tahoma, Arial, "Hiragino Sans GB", "Microsoft YaHei", "\5B8B\4F53", sans-serif;
+    float: left;
+}
+
+.produceNum {
+    float: left;
+    font-size: 12px;
+    color: #8c8c8c;
+    line-height: 28px;
+    margin-left: 4px;
+}
+
+.produceBottom {
+    width: 208px;
+    height: 24px;
+    margin-top: 14psx;
+    margin-bottom: 4px;
+}
+
+.product {
+    float: left;
+    /* clear: Sboth; */
+    margin-right: 32px;
+    margin-top: 12px;
+}
+
+.jia {
+    height: 12px;
+    width: 12px;
+    float: left;
+    margin-left: 67px;
+}
+
+.jiaImg {
+    height: 20px;
+    width: 20px;
+}
+
+/* .finalProduct {
+    clear: both;
+} */
+
+.product1 {
+    /* float: left; */
+    /* clear: Sboth; */
+    margin-right: 10px;
+    margin-top: 10px;
+    clear: both;
+}

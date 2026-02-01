@@ -1,0 +1,53 @@
+/* 把所有的标签内外边距清零 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* 让内外边距、边框不撑开盒子宽度，布局更可控 */
+}
+
+/* em和i标签 斜体的文字不倾斜 */
+em,
+i {
+    font-style: normal;
+}
+
+/* 去掉li的小圆点 */
+li {
+    list-style: none;
+}
+
+img {
+    border: 0;
+    vertical-align: middle;
+}
+
+/* 去掉列表默认圆点 */
+ul,
+ol {
+    list-style: none;
+}
+
+/* 按钮、输入框统一样式，清除浏览器默认样式 */
+button,
+input,
+textarea,
+select {
+    font-family: inherit;
+    font-size: inherit;
+    color: inherit;
+    border: 0;
+    outline: none;
+    background: none;
+    outline: none;
+}
+
+a {
+    font-style: normal;
+    text-decoration: none;
+}
+
+body {
+    -webkit-font-smoothing: antialiases;
+    background-color: #fff;
+}

@@ -1,0 +1,288 @@
+body {
+    background-color: #f0eff2;
+}
+
+
+.Loginoption {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+}
+
+.topLogin {
+    position: relative;
+}
+
+.topLogin a {
+    font-size: 12px;
+    text-align: center;
+    line-height: 16px;
+    color: #666666;
+}
+
+.logo h1 a {
+    font-size: 0px;
+}
+
+.topBox {
+    height: 80px;
+
+}
+
+.loginBody {
+    margin: 88px auto;
+    width: 974px;
+    height: 517px;
+    background-color: #fff;
+    /* position: relative; */
+    border-radius: 18px;
+}
+
+.loginLeft,
+.loginRight {
+    float: left;
+}
+
+.loginLeft {
+    height: 517px;
+    width: 402px;
+    position: relative;
+}
+
+.loginRight {
+    height: 517px;
+    width: 572px;
+    /* background-color: blue; */
+}
+
+.leftTitle {
+    font-size: 24px;
+    font-weight: bold;
+    color: #11192d;
+    text-align: center;
+    font-family: "JDZhengHT-Regular",
+        Tahoma,
+        Arial,
+        "Hiragino Sans GB",
+        "Microsoft YaHei",
+        "\5B8B\4F53",
+        sans-serif;
+    line-height: 60px;
+    margin-top: 70px;
+}
+
+.fengexian {
+    height: 386px;
+    position: absolute;
+    top: 50%;
+    margin-top: -193px;
+    right: 0px;
+    width: 1px;
+    background-color: #f2f2f2;
+
+}
+
+.QRcode {
+    height: 180px;
+    width: 180px;
+}
+
+.QRcodeBox {
+    margin-left: 112px;
+    margin-top: 19px;
+    border: 1px solid #e5e8ec;
+    height: 182px;
+    width: 182px;
+}
+
+.step {
+
+    font-size: 12px;
+    color: #7c889c;
+    line-height: 16px;
+    text-align: center;
+    line-height: normal;
+    font-weight: 400px;
+    font-family: "PingFang SC",
+        Tahoma,
+        Arial,
+        "Hiragino Sans GB",
+        "Microsoft YaHei",
+        "\5B8B\4F53",
+        sans-serif;
+    margin-top: 25px;
+}
+
+.step a {
+    color: #ff0000;
+}
+
+.helpLeft {
+    text-align: center;
+    margin-top: 25px;
+}
+
+.helpLeft a {
+    font-size: 14px;
+    color: #6c6c6c
+}
+
+.rightHead {
+    height: 26px;
+    width: 350px;
+    margin: 85px auto 0;
+    text-align: center;
+    /* background-color: #f5f5f5; */
+    line-height: 26px;
+    font-size: 22px;
+    font-family: "PingFang SC",
+        Tahoma,
+        Arial,
+        "Hiragino Sans GB",
+        "Microsoft YaHei",
+        "\5B8B\4F53",
+        sans-serif;
+    font-weight: 500px;
+}
+
+.passwordLogin,
+.rightline {
+    float: left;
+}
+
+.phoneLogin {
+    float: right;
+}
+
+.passwordLogin {
+    color: #fa2c19;
+}
+
+.phoneLogin {
+    color: #1a1a1a;
+}
+
+.rightline {
+    height: 16px;
+    width: 1px;
+    background-color: #e5e8ec;
+    margin-top: 5px;
+    margin-left: 77px;
+}
+
+.bodyRight {
+    width: 350px;
+    height: 230px;
+    margin: 50px auto 0;
+}
+
+.countLogin,
+.passwordLoginInput {
+    background-color: #f3f6f8;
+    height: 48px;
+    width: 350px;
+    border-radius: 6px;
+    border: 1px solid #f3f6f8;
+}
+
+.countLoginBox,
+.passwordLoginBox {
+    margin-bottom: 16px;
+    height: 48px;
+    width: 350px;
+}
+
+.countLogin:hover,
+.passwordLoginInput:hover {
+    background-color: #e5e8ec !important;
+}
+
+.loginButton {
+    margin-top: 52px;
+    width: 350px;
+    height: 48px;
+    background-color: #fa2c19;
+    border-radius: 6px;
+    font-family: "PingFang SC",
+        Tahoma,
+        Arial,
+        "Hiragino Sans GB",
+        "Microsoft YaHei",
+        "\5B8B\4F53",
+        sans-serif;
+    font-weight: 500;
+    text-align: center;
+    line-height: 48px;
+    font-size: 16px;
+    color: #fff;
+    /* margin: 52px auto 0; */
+}
+
+.bodyBottom {
+    width: 350px;
+    height: 107px;
+    /* background-color: purple; */
+    margin: 0 auto;
+}
+
+.RightHelp {
+
+    width: 350px;
+    height: 14px;
+}
+
+.zhifubao {
+    height: 14px;
+    width: 14px;
+    margin: 0 auto;
+    float: left;
+    margin: 18px 0 0 67px;
+}
+
+.zhifubaoImg {
+    height: 100%;
+    width: auto;
+}
+
+.rightline1 {
+    height: 14px;
+    width: 1px;
+    background-color: #e5e8ec;
+    margin-top: 25px;
+    margin-left: 32px;
+    float: left;
+}
+
+.forgetCount {
+    float: left;
+    margin: 25px 0 0 18px;
+    font-size: 14px;
+    color: #50607a;
+    text-align: center;
+    line-height: 14px;
+    height: 14px;
+}
+
+.rightline2 {
+    height: 14px;
+    width: 1px;
+    background-color: #e5e8ec;
+    margin-top: 25px;
+    margin-left: 18px;
+    float: left;
+}
+
+.agreement {
+    margin-bottom: 20px;
+    float: left;
+    text-align: center;
+    margin-left: 68px;
+    margin-top: 21px;
+    line-height: 12px;
+    font-size: 12px;
+    color: #50607a;
+}
+
+.agreement a {
+    color: #fa2c19;
+}
